@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+vendor/
+*.sql.gz
+*.sql.zip
+*_backup.sql
+*-backup.sql
+*.backup.sql
+*_dump.sql
+*-dump.sql
+*.dump.sql
+*.bak
+*.log
+*.dump
+*.sqlite
+*.sqlite3
