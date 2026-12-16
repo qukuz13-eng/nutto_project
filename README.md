@@ -25,7 +25,7 @@
    ```
 
 4. สร้างฐานข้อมูลโดยนำเข้า `schema.sql` ผ่าน phpMyAdmin หรือ MySQL client
-5. ตั้งค่าการเชื่อมต่อฐานข้อมูลด้วย environment variables `DB_HOST`, `DB_NAME`, `DB_USER` และ `DB_PASSWORD` หากไม่กำหนด ระบบใช้ค่าเริ่มต้นสำหรับ XAMPP ในเครื่อง (`127.0.0.1`, `smart_lab_repair`, `root`, รหัสผ่านว่าง)
+5. สำหรับ XAMPP ที่ใช้ค่าตั้งต้น สามารถข้ามการตั้งค่าฐานข้อมูลได้ หากใช้ค่าอื่น ให้กำหนด environment variables `DB_HOST`, `DB_NAME`, `DB_USER` และ `DB_PASSWORD` หรือคัดลอก `db_config.local.php.example` เป็น `db_config.local.php` แล้วใส่ค่าของเครื่อง ไฟล์จริงนี้ถูก ignore ไม่ส่งขึ้น GitHub
 6. เปิดโปรเจกต์ผ่านเว็บเซิร์ฟเวอร์ PHP แล้วเข้า `setup.php` เพื่อสร้างบัญชีผู้ดูแลระบบบัญชีแรก
 
 ห้ามใช้ค่าฐานข้อมูลเริ่มต้นสำหรับระบบที่เปิดให้เข้าถึงจากอินเทอร์เน็ต ให้กำหนดค่าลับจากระบบ environment ของโฮสต์แทน

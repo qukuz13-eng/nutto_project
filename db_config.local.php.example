@@ -1,0 +1,9 @@
+<?php
+declare(strict_types=1);
+
+return [
+    'DB_HOST' => 'your-database-host',
+    'DB_NAME' => 'your-database-name',
+    'DB_USER' => 'your-database-username',
+    'DB_PASSWORD' => 'your-database-password',
+];
